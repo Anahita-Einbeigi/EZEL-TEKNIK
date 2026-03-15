@@ -1,0 +1,54 @@
+{
+  "home": "Hem",
+  "about": "Om oss",
+  "services": "Våra tjänster",
+  "contact": "Kontakta oss",
+
+  "homeTitle": "Välkommen till EZ ELTEKNIK",
+  "homeIntro": "Din lokala expert på elinstallationer och elektrikerlösningar i Göteborg och utanför.",
+
+  "servicesIntro": "Vi erbjuder ett brett utbud av tjänster för både privatpersoner och företag. Oavsett om du behöver hjälp med en enkel elinstallation eller ett komplext entreprenadprojekt, kan vi hjälpa dig.",
+
+  "serviceInstallations": "Elinstallationer",
+  "serviceInstallationsText": "Professionella och säkra installationer för bostäder, kontor och kommersiella fastigheter.",
+
+  "serviceMaintenance": "Service och underhåll",
+  "serviceMaintenanceText": "Regelbunden service för att säkerställa att dina system fungerar problemfritt och effektivt.",
+
+  "serviceProjects": "Små och stora projekt",
+  "serviceProjectsText": "Oavsett om det gäller installation av ett nytt uttag, byte till ny elcentral eller renovering av ett helt hus eller lägenhet, har vi kompetensen att hjälpa dig.",
+
+  "aboutText1": "Med många års erfarenhet inom branschen erbjuder vi professionella tjänster för allt från service till projekt, Vi strävar efter att leverera högkvalitativa jobb oavsett storlek. Låt oss hjälpa dig med allt inom elinstallation, service/ projekt och underhåll.",
+  "aboutText2": "På EZ Elteknik är vi stolta över att vara ett pålitligt och kunnigt elinstallationsföretag. Med många års erfarenhet inom elbranschen har vi byggt upp ett starkt rykte för vår professionalism och kvalitet. Vi erbjuder skräddarsydda lösningar för både privatpersoner och företag, och vårt team består av certifierade elektriker som alltid strävar efter att leverera förstklassigt arbete.",
+  "aboutText3": "Vårt mål är att skapa trygga och hållbara elinstallationer som håller över tid. Vi jobbar med moderna lösningar och ser till att varje projekt följer de senaste säkerhetsföreskrifterna. Din säkerhet är vår prioritet.",
+
+  "contactIntro": "Har du frågor om våra tjänster eller vill du boka ett möte? Tveka inte att kontakta oss. Vi hjälper gärna till med rådgivning, offertförfrågningar eller planering av ditt nästa projekt.",
+
+  "name": "Namn",
+  "email": "E-post",
+  "phone": "Telefon",
+  "message": "Meddelande",
+  "send": "Skicka",
+
+  
+  "servicesIntroMain": "Vi anpassar alla våra tjänster efter dina specifika behov och ser till att arbetet utförs enligt de högsta branschstandarderna.",
+
+  "servicesTitle": "Våra tjänster",
+
+  "smartLightingText": "Står du inför en nybyggnation, en renovering, eller vill du bara göra ditt utrymme smartare? vi använder oss av Plejd, med plejd kan du enkelt introducera smarta funktioner i ditt hem eller i din verksamhet. När installationen är klar kan ni enkelt styra produkterna från din vanliga knapp eller via Plejd-appen, samt skapa scenarion och schemaläggningar.",
+
+  "batteryText": "Batterilagring är en teknik som gör det möjligt att lagra elektrisk energi. Den lagrade energin kan komma från flera källor, däribland solceller.",
+
+  "chargingText": "Installation av laddstationer för hem och företag, för en enkel och säker laddning av ditt elfordon. Med vår kunskap och erfarenhet erbjuder vi pålitliga och skräddarsydda lösningar som möter dina specifika behov.",
+
+  "batteryTitle": "Batterilagring",
+  "smartLightingTitle": "Smarta belysning",
+  "chargingTitle": "Laddstationer",
+
+  "team": "Vårt team",
+  "vd": "VD - Ägare",
+  "linus-info": "Linus har över 7 års erfarenhet inom elbranschen och är certifierad elektriker. Han har en passion för att leverera högkvalitativa lösningar och säkerställa kundnöjdhet i varje projekt.",
+  "filip-info": "Filip är en skicklig elektriker med över 7 års erfarenhet inom elinstallationer. Han är känd för sin noggrannhet och sitt engagemang för att leverera säkra och effektiva lösningar till våra kunder."
+}
+
+

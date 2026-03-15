@@ -1,0 +1,52 @@
+{
+  "home": "Home",
+  "about": "About Us",
+  "services": "Our Services",
+  "contact": "Contact us",
+
+  "homeTitle": "Welcome to EZ Elteknik",
+  "homeIntro": "Your local expert in electrical installations and electrical solutions in Gothenburg and surrounding areas.",
+
+  "servicesIntro": "We offer a wide range of services for both private individuals and companies. Whether you need help with a simple electrical installation or a complex project, we are here to help.",
+
+  "serviceInstallations": "Electrical Installations",
+  "serviceInstallationsText": "Professional and safe installations for homes, offices, and commercial properties.",
+
+  "serviceMaintenance": "Service & Maintenance",
+  "serviceMaintenanceText": "Regular maintenance to ensure your systems operate safely and efficiently.",
+
+  "serviceProjects": "Small & Large Projects",
+  "serviceProjectsText": "From installing a new outlet to replacing an electrical panel or renovating an entire home or apartment.",
+
+  "batteryTitle": "Battery Storage",
+  "smartLightingTitle": "Smart Lighting", 
+  "chargingTitle": "Charging Stations",
+
+  "aboutText1": "With many years of experience in the industry, we offer professional services for everything from maintenance to projects. We strive to deliver high-quality work regardless of the size of the job. Let us assist you with all aspects of electrical installation, service, projects, and maintenance.",
+  "aboutText2": "At EZ Elteknik, we take pride in being a reliable and knowledgeable electrical installation company. With extensive experience in the electrical industry, we have built a strong reputation for professionalism and quality. We provide tailored solutions for both private clients and businesses, and our team consists of certified electricians who always aim to deliver first-class work.",
+  "aboutText3": "Our goal is to create safe and sustainable electrical installations that stand the test of time. We work with modern solutions and ensure that every project complies with the latest safety regulations. Your safety is our top priority.",
+
+  "contactIntro": "Do you have questions about our services or want to book a meeting? Feel free to contact us. We are happy to help with advice, quotations, or planning your next project.",
+
+  "name": "Name",
+  "email": "Email",
+  "phone": "Phone",
+  "message": "Message",
+  "send": "Send",
+
+  "servicesIntroMain": "We tailor all our services to your specific needs and ensure that the work is carried out according to the highest industry standards.",
+
+  "servicesTitle": "Our services",
+
+  "smartLightingText": "Are you facing a new construction project, a renovation, or do you simply want to make your space smarter? We use Plejd to easily introduce smart functions in your home or business. Once the installation is complete, you can control the products via your regular switch or through the Plejd app, as well as create scenes and schedules.",
+
+  "batteryText": "Battery storage is a technology that makes it possible to store electrical energy. The stored energy can come from several sources, including solar panels.",
+
+  "chargingText": "Installation of charging stations for homes and businesses, providing simple and safe charging for your electric vehicle. With our knowledge and experience, we offer reliable and tailored solutions that meet your specific needs.",
+
+  "team": "Our Team",
+  "vd": "CEO - Owner",    
+  "linus-info": "Linus has over 7 years of experience in the electrical industry and is a certified electrician. He has a passion for delivering high-quality solutions and ensuring customer satisfaction in every project.",
+  "filip-info": "Filip is a skilled electrician with over 7 years of experience in electrical installations. He is known for his precision and commitment to delivering safe and efficient solutions to our customers."
+}
+
